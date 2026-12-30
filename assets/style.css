@@ -1,0 +1,161 @@
+/* Global application styling */
+
+.stApp {
+    background-color: #f5f7fb;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+/* Main headings */
+
+h1, h2, h3 {
+    color: #173b65 !important;
+    font-weight: 700 !important;
+}
+
+/* Sidebar
+
+[data-testid="stSidebar"] {
+    background-color: #102a43;
+}
+
+[data-testid="stSidebar"] * {
+    color: white !important;
+} */
+/* Professional purple sidebar */
+
+[data-testid="stSidebar"] > div:first-child {
+    background-color: #251B45;
+}
+
+/* Sidebar success box */
+[data-testid="stSidebar"] [data-testid="stAlertContainer"],
+[data-testid="stSidebar"] [data-testid="stSuccessContainer"] > div {
+    background-color: #1E3A8A;
+    border-radius: 8px;
+}
+
+/* Sidebar text */
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: #FFFFFF !important;
+}
+
+/* Navigation options */
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    color: #FFFFFF !important;
+}
+
+/* Sidebar buttons */
+
+[data-testid="stSidebar"] .stButton > button {
+    background-color: #6C63FF;
+    color: white !important;
+    border-radius: 8px;
+    border: none;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background-color: #5145CD;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+}
+
+/* Input fields */
+
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 8px;
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+/* Dataframes */
+
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+}
+
+/* Dividers */
+
+hr {
+    border-color: #e2e8f0;
+}
+
+
+/* Authentication page */
+
+.auth-container {
+    max-width: 460px;
+    margin: 35px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(37, 27, 69, 0.10);
+    border: 1px solid #eeeaf7;
+}
+
+.auth-heading {
+    text-align: center;
+    color: #251B45;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.auth-logo {
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+/* Authentication buttons */
+
+.stButton > button {
+    background-color: #6C63FF;
+    color: white;
+    border-radius: 9px;
+    font-weight: 600;
+    border: none;
+    min-height: 42px;
+}
+
+.stButton > button:hover {
+    background-color: #5145CD;
+    color: white;
+}

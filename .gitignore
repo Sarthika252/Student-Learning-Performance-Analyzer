@@ -1,0 +1,17 @@
+#Secret credentials
+.streamlit/secrets.toml
+
+#Python cache files
+__pycache__/
+*.pyc
+*.pyd
+
+#Virtual environment
+venv/
+.venv/
+
+#Temporary files
+*.log
+
+#Dataset
+dataset/Students_Grading_Dataset.csv
